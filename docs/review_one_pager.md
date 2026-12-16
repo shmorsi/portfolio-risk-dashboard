@@ -28,6 +28,6 @@ Daily adjusted prices from the Datathon starter set, Bank of Canada CAD conversi
 
 ---
 
-[Project repository](https://github.com/shmorsi/poly-datathon-2026) · Review entry point `/review.html`
+[Project repository](https://github.com/shmorsi/portfolio-risk-dashboard) · Review entry point `/review.html`
 
 *Educational simulation. No orders are placed.*

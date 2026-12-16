@@ -10,7 +10,7 @@ import pytest
 from scripts import render_pdfs as rp
 
 ROOT = Path(__file__).resolve().parent.parent
-REPO = "https://github.com/shmorsi/poly-datathon-2026"
+REPO = "https://github.com/shmorsi/portfolio-risk-dashboard"
 
 
 def html(md, **kw):
@@ -131,7 +131,7 @@ def test_the_one_pager_fails_past_one_page():
 def test_figures_are_quantities_not_names_years_or_addresses():
     text = ("Robert put 40 % of his savings in it; the same fall is $207,146 against the $90,000 he set. It broke at "
             "9 %, in this 2021–26 replay (Nov 2021 to Nov 2026). Receipt: 14 of 14. Claude Sonnet 5.5, SHA-256, S3, "
-            "EC2, PolyFinances Datathon 2026, https://github.com/shmorsi/poly-datathon-2026 and shmorsi.github.io.")
+            "EC2, PolyFinances Datathon 2026, https://github.com/shmorsi/portfolio-risk-dashboard and shmorsi.github.io.")
     assert rp.figures(text) == ["40 %", "$207,146", "$90,000", "9 %", "14", "14"]
     assert rp.figures("−34.5 % and 1,315 tokens, 0.7") == ["−34.5 %", "1,315", "0.7"]
 

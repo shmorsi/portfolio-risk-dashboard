@@ -15,7 +15,6 @@ data/etf_holdings.csv
 data/cache
 data/runs
 docs/research
-.claude
 .superpowers
 tests
 .DS_Store

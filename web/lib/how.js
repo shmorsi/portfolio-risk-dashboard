@@ -17,7 +17,7 @@ const lower1 = (s) => (s ? s.charAt(0).toLowerCase() + s.slice(1) : s);
 export const INVESTORS = ["robert", "mateo", "amira", "canadian"];
 export const PERSONAS = new Set(["robert", "mateo", "amira"]);       // fictional investors whose limits are assumptions (R13)
 export const PUBLIC_URL = "https://shmorsi.github.io/poly-datathon-2026/";
-export const REPO_URL = "https://github.com/shmorsi/poly-datathon-2026";
+export const REPO_URL = "https://github.com/shmorsi/portfolio-risk-dashboard";
 
 /* ---- provenance (R15) ---- */
 /* the years this replay covers, from the Result's own series dates: "2021–26" */

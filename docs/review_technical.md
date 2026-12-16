@@ -28,7 +28,7 @@ flowchart LR
 | `POST /api/review/explain` | Accepts a review reference and goal. One Bedrock Converse call can use `open_evidence` to select up to three distinct calculated cards. |
 | Saved static walkthrough | Shows rounded weekly paths, approved industry aggregates and coverage. Authenticated live use can show named ETF holdings from eligible issuer snapshots. |
 
-**Estimated cost.** The event hosting estimate is about US$1.10 for 39 hours of one EC2 instance, EBS volume and public IPv4 address. With 1,200 assumed input tokens and a 512-token output cap, one evidence-selection call would cost about US$0.0083 at the dated US inference profile rates. Guardrails charges depend on text units. The public walkthrough makes no model calls. [Hosting assumptions](https://github.com/shmorsi/poly-datathon-2026/blob/main/docs/deploy.md#9-cost-estimate) · [Dated AWS price evidence](https://github.com/shmorsi/poly-datathon-2026/blob/main/docs/aws_evidence/07-price-list.json)
+**Estimated cost.** The event hosting estimate is about US$1.10 for 39 hours of one EC2 instance, EBS volume and public IPv4 address. With 1,200 assumed input tokens and a 512-token output cap, one evidence-selection call would cost about US$0.0083 at the dated US inference profile rates. Guardrails charges depend on text units. The public walkthrough makes no model calls. [Hosting assumptions](https://github.com/shmorsi/portfolio-risk-dashboard/blob/main/docs/deploy.md#9-cost-estimate) · [Dated AWS price evidence](https://github.com/shmorsi/portfolio-risk-dashboard/blob/main/docs/aws_evidence/07-price-list.json)
 
 ## 2. Calculation methods
 
@@ -44,17 +44,17 @@ flowchart LR
 
 The calculation creates evidence cards with comparisons, units, methods and provenance. The optional Bedrock Converse call receives the user’s focus and card IDs and labels. The server accepts up to three distinct allowable IDs and displays their computed text. Portfolio inputs and price or issuer rows are omitted from the model request. The goal is screened for account details and advice requests. A rules-based selector can return evidence when Bedrock is unavailable or its response fails validation.
 
-A review reference must correspond to an existing calculation. The prototype simulates orders in application state without a brokerage integration or execution path. The project’s classic deployment documents password-protected CloudFront and EC2, Guardrails and a least-privilege IAM role. [Classic AWS configuration and evidence](https://github.com/shmorsi/poly-datathon-2026/blob/main/docs/aws.md)
+A review reference must correspond to an existing calculation. The prototype simulates orders in application state without a brokerage integration or execution path. The project’s classic deployment documents password-protected CloudFront and EC2, Guardrails and a least-privilege IAM role. [Classic AWS configuration and evidence](https://github.com/shmorsi/portfolio-risk-dashboard/blob/main/docs/aws.md)
 
 ## 4. Evidence example
 
-In Robert’s recorded example, XIU represents 45% of money and 71.1% of historical risk. With a hypothetical 40% NVIDIA allocation, Robert’s balance falls to $408,174 CAD and spends 188 market sessions below his assumed $510,000 CAD floor. The fictional starting balance is $600,000 CAD and his loss capacity is $90,000 CAD. The public path is rounded. [Calculation methods](https://github.com/shmorsi/poly-datathon-2026/blob/main/docs/finance_methods.md)
+In Robert’s recorded example, XIU represents 45% of money and 71.1% of historical risk. With a hypothetical 40% NVIDIA allocation, Robert’s balance falls to $408,174 CAD and spends 188 market sessions below his assumed $510,000 CAD floor. The fictional starting balance is $600,000 CAD and his loss capacity is $90,000 CAD. The public path is rounded. [Calculation methods](https://github.com/shmorsi/portfolio-risk-dashboard/blob/main/docs/finance_methods.md)
 
 For a holdings example, open XIU’s Financials exposure. The saved issuer snapshot reports 41.23% of the fund in Financials. Multiplying by Robert’s 45% fund weight gives approximately 18.55% of the whole portfolio. The holding date, coverage and issuer link let the user inspect this result. [XIU issuer page](https://www.blackrock.com/ca/investors/en/products/239832/ishares-sptsx-60-index-etf)
 
 ## 5. Reproduction and validation
 
-Use the release checkout. Install the Python dependencies, put the organizers’ starter set in `data/starter/`, run `EPICENTRE_NO_BEDROCK=1 uvicorn server:app --host 127.0.0.1 --port 8000`, then open `/review.html`. Put a permitted issuer snapshot in `data/etf_holdings.csv` to enable company detail. For Bedrock, apply the AWS configuration in the runbook. [Runbook](https://github.com/shmorsi/poly-datathon-2026/blob/main/docs/deploy.md)
+Use the release checkout. Install the Python dependencies, put the organizers’ starter set in `data/starter/`, run `EPICENTRE_NO_BEDROCK=1 uvicorn server:app --host 127.0.0.1 --port 8000`, then open `/review.html`. Put a permitted issuer snapshot in `data/etf_holdings.csv` to enable company detail. For Bedrock, apply the AWS configuration in the runbook. [Runbook](https://github.com/shmorsi/portfolio-risk-dashboard/blob/main/docs/deploy.md)
 
 The review API checks cover same-base historical paths, single-holding funding limits, combined direct and fund exposure, a baseline-only request and rejection of an unknown evidence reference. Frontend checks cover weight parsing, funding validation, drawdown from a running high and ticker identification. The saved view can be inspected separately to confirm it carries only the public cut. [Python checks](../tests/test_order_review.py) · [Browser logic checks](../tests/test_review_frontend.mjs)
 

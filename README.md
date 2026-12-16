@@ -1,4 +1,4 @@
-# ÉPICENTRE — Portfolio Risk Intelligence
+# Portfolio Risk Dashboard (ÉPICENTRE)
 
 **Project focus:** ETF look-through, concentration risk and evidence-grounded historical portfolio replay. A team datathon project; all showcased orders are simulated.
 
@@ -6,9 +6,9 @@
 
 See through your ETFs and replay portfolio changes against market history and your own limits. ÉPICENTRE is a portfolio and order preview for self-directed investors, built for the 2026 PolyFinances AlphaForge AI Datathon.
 
-[Open the public demo](https://shmorsi.github.io/poly-datathon-2026/) · [Open the AWS workspace](https://dqetfenyawfe9.cloudfront.net/review.html) · [Technical notes](docs/review_technical.md) · [One-pager](docs/review_one_pager.md)
+[Open the public demo](https://shmorsi.github.io/portfolio-risk-dashboard/) · [Open the AWS workspace](https://dqetfenyawfe9.cloudfront.net/review.html) · [Technical notes](docs/review_technical.md) · [One-pager](docs/review_one_pager.md)
 
-[![ÉPICENTRE live investor workspace — actual website screenshot](docs/images/epicentre-live-workspace.png)](https://shmorsi.github.io/poly-datathon-2026/)
+[![ÉPICENTRE live investor workspace — actual website screenshot](docs/images/epicentre-live-workspace.png)](https://shmorsi.github.io/portfolio-risk-dashboard/)
 
 ## Try the review
 
@@ -27,7 +27,7 @@ The public demo includes four saved cases. In the authenticated AWS workspace, c
 
 ## From a question to evidence
 
-The application calculates allocation, risk and historical losses. Bedrock Guardrails screen the investor’s question. Claude then uses the `open_evidence` tool to select up to three existing evidence cards. The application validates the selected IDs and displays the calculated result with its source and method. It can select evidence using rules if Bedrock is unavailable.
+The application calculates allocation, risk and historical losses. Bedrock Guardrails screen the investor’s question. A Bedrock-hosted language model then uses the `open_evidence` tool to select up to three existing evidence cards. The application validates the selected IDs and displays the calculated result with its source and method. It can select evidence using rules if Bedrock is unavailable.
 
 [Architecture and methods](docs/review_technical.md) · [AWS setup](docs/aws.md) · [Deployment runbook](docs/deploy.md)
 

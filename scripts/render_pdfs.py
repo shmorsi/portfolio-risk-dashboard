@@ -28,7 +28,7 @@ from pathlib import Path
 
 ROOT = Path(__file__).resolve().parent.parent
 DOCS = ROOT / "docs"
-REPO = "https://github.com/shmorsi/poly-datathon-2026"
+REPO = "https://github.com/shmorsi/portfolio-risk-dashboard"
 PRINT_CSS = DOCS / "print" / "print.css"
 DEFAULT_OUT = Path.home() / "Desktop" / "EPICENTRE_deliverables"
 DEFAULT_CDP = Path("/tmp/epi_lanes/cdp.mjs")

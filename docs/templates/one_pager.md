@@ -36,6 +36,6 @@ Robert sees the move against his own limits, in dollars, before acting: its wors
 
 ---
 
-**Static demo**, public, no AWS call: [shmorsi.github.io/poly-datathon-2026](https://shmorsi.github.io/poly-datathon-2026/) · **Live app on AWS**, with the password from the submission form, until the AWS account closes: [dqetfenyawfe9.cloudfront.net](https://dqetfenyawfe9.cloudfront.net) · **Code**: [github.com/shmorsi/poly-datathon-2026](https://github.com/shmorsi/poly-datathon-2026)
+**Static demo**, public, no AWS call: [shmorsi.github.io/poly-datathon-2026](https://shmorsi.github.io/poly-datathon-2026/) · **Live app on AWS**, with the password from the submission form, until the AWS account closes: [dqetfenyawfe9.cloudfront.net](https://dqetfenyawfe9.cloudfront.net) · **Code**: [github.com/shmorsi/portfolio-risk-dashboard](https://github.com/shmorsi/portfolio-risk-dashboard)
 
 *Educational simulation. This is not financial advice.*
