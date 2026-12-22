@@ -1,0 +1,115 @@
+/* Editorial presentation matching shmorsi.github.io: archival paper, charcoal ink, forest and oxblood accents,
+   Newsreader headings, IBM Plex Sans text, IBM Plex Mono labels. Loaded after review.css. */
+:root {
+  color-scheme: light;
+  --bg: #F6F3EC;
+  --surface: #FCFBF8;
+  --line: #D6D0C4;
+  --line-strong: #A9A295;
+  --review-ink: #14171C;
+  --muted: #5E646D;
+  --cyan: #173B2E;
+  --cyan-strong: #0E261D;
+  --cyan-tint: #E6EBE4;
+  --green: #173B2E;
+  --green-tint: #E6EBE4;
+  --amber: #7A5418;
+  --amber-tint: #F6EEDA;
+  --navy: #3F6B8A;
+  --shadow: 0 1px 0 rgba(20, 23, 28, .04);
+  --order-line: #8B2635;
+  --after-tint: #F6E9EA;
+  --input: #FCFBF8;
+  --radius: 2px;
+  --num: "IBM Plex Mono", ui-monospace, Menlo, monospace;
+}
+html, body { background: var(--bg); color: var(--review-ink); }
+body { font-family: "IBM Plex Sans", -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif; font-size: 15px; }
+h1, h2, h3, .masthead h1 { font-family: "Newsreader", Georgia, "Times New Roman", serif; font-weight: 500; letter-spacing: -0.02em; }
+
+/* Portfolio strip and app bar */
+.sm-strip { background: var(--bg) !important; color: var(--muted) !important; border-bottom: 1px solid var(--line) !important; font-family: "IBM Plex Mono", ui-monospace, Menlo, monospace !important; }
+.sm-strip a { color: var(--ink-2, #3D434C) !important; }
+.sm-strip .sm-name { color: var(--review-ink) !important; font-family: "Newsreader", Georgia, serif; font-size: 15px; text-transform: none; letter-spacing: -0.01em; font-weight: 600; }
+.sm-strip .sm-note { color: var(--muted) !important; }
+.topbar { background: rgba(246, 243, 236, .96); border-bottom: 2px solid var(--review-ink); }
+.brand-mark { background: var(--surface); color: var(--cyan); border: 1px solid var(--line-strong); border-radius: 2px; }
+.brand span span { color: var(--muted); }
+.primary-nav a { font-family: "IBM Plex Sans", sans-serif; }
+.mode-chip { background: var(--surface); border-color: var(--line-strong); border-radius: 2px; }
+.mode-chip[data-mode="live"] { border-color: #7E9A8B; }
+.mode-chip[data-mode="live"] > span:first-child { box-shadow: 0 0 0 2px #C9D8CF; }
+.mode-chip[data-mode="saved"] { border-color: #B89A62; }
+.mode-chip[data-mode="loading"] > span:first-child { background: var(--muted); }
+
+/* Opening */
+.masthead h1 { color: var(--review-ink); font-weight: 500; }
+.masthead-brand, .masthead .masthead-brand { font-family: "IBM Plex Mono", monospace; letter-spacing: .12em; color: #8B2635; }
+.masthead-visual { color: #3F6B8A; opacity: .85; }
+.masthead-visual::after { background: linear-gradient(180deg, transparent 10%, var(--bg) 77%); }
+.masthead-action, .button { border-radius: 2px; }
+.masthead-custom { border-color: var(--line-strong); background: var(--surface); color: var(--review-ink); }
+.masthead-examples { color: var(--ink-2, #3D434C); }
+.masthead-example-options button { border-color: var(--line-strong); border-radius: 2px; background: var(--surface); color: var(--review-ink); }
+@media (hover: hover) and (pointer: fine) {
+  .masthead-custom:hover, .masthead-example-options button:hover { background: var(--surface-2, #EFECE3); }
+  .masthead-action:hover { background: #EFECE3; color: var(--review-ink); }
+}
+
+/* Controls */
+.segmented { background: #EFECE3; border-radius: 2px; }
+.segmented button { border-radius: 2px; }
+.segmented button[aria-pressed="true"] { background: var(--surface); border-color: var(--line-strong); box-shadow: none; }
+.select-wrap select, .field input, .field textarea, .holding-editor-row input, .icon-button, .button.outline { background: var(--input); border-radius: 2px; }
+.field input::placeholder, .field textarea::placeholder, .holding-editor-row input::placeholder { color: #7A7F87; }
+.button.primary { background: var(--cyan); border-color: var(--cyan); color: #FCFBF8; }
+.button.primary:hover:not(:disabled) { background: var(--cyan-strong); border-color: var(--cyan-strong); }
+.button.outline:hover:not(:disabled) { background: var(--cyan-tint); border-color: var(--cyan); color: var(--cyan); }
+
+/* Panels */
+.holding-row { background: var(--surface); }
+.meter { background: #E3DDD0; }
+.scenario { background: #F8F0F1; border: 1px solid #DDBFC3; }
+.scenario .kicker { color: #8B2635; }
+.scenario p:not(.kicker) { color: #3D434C; }
+.scenario-button { background: #8B2635; color: #FCFBF8; border-radius: 2px; }
+.scenario-button:hover:not(:disabled) { background: #6E1D29; }
+.exposure-strip { background: #F1EEE6; border-color: var(--line); }
+.exposure-strip .mini-icon, .explain-label .mini-icon { background: #E6EBE4; }
+.risk-notice { background: var(--surface); border-color: var(--line); }
+.risk-notice[data-tone="warn"] { background: #F8ECEC; border-color: #D9A7AC; color: #8B2635; }
+.risk-notice[data-tone="ok"] { border-color: #8FB09F; }
+.risk-notice[data-tone="unknown"] { border-color: #C9AE78; }
+.metrics, .chart-card, .company-calc, .evidence-item { background: var(--surface); }
+.chart-svg .axis-line { stroke: var(--line); }
+.chart-svg .chart-cursor { stroke: var(--muted); }
+.chart-svg .chart-dot { stroke: var(--surface); }
+.badge, .fund-meta, .workflow > div { background: #F1EEE6; border-radius: 2px; }
+.badge.low { border-color: #C9AE78; }
+.badge.ok { border-color: #8FB09F; }
+.fund-table .featured-company td { background: #E6EBE4; }
+.fund-table .other-row td { background: #F7F5EF; }
+.empty-state { background: #F1EEE6; }
+.explain-card { background: #F1EEE6; border-color: var(--line); }
+.explain-result { border-color: var(--line); }
+.loading-line { background: linear-gradient(90deg, #EFECE3, #E3DDD0, #EFECE3); }
+.dialog-actions { background: #F1EEE6; }
+.allocation-table td:last-child { background: #F8F0F1; }
+.allocation-table .other-row td:last-child { background: #FBF6F6; }
+.panel, .card, dialog { border-radius: 2px; }
+
+/* Opening: readable charcoal copy over the earth plate, which is inverted into an engraved plate on paper. */
+.masthead .masthead-description { color: #3D434C; }
+.masthead h1 { letter-spacing: -0.025em; }
+.masthead-action { background: var(--cyan); border-color: var(--cyan); color: #FCFBF8; border-radius: 2px; font-weight: 500; }
+.masthead-action.masthead-custom { background: var(--surface); border-color: var(--line-strong); color: var(--review-ink); }
+@media (hover: hover) and (pointer: fine) {
+  .masthead-action:hover { background: #0E261D; color: #FCFBF8; }
+  .masthead-action.masthead-custom:hover { background: #EFECE3; color: var(--review-ink); }
+}
+.masthead-earth { filter: invert(1) grayscale(1) contrast(1.15) brightness(1.02); mix-blend-mode: multiply; opacity: .55; }
+.masthead-visual::after { background: linear-gradient(90deg, var(--bg), transparent 50%); }
+@media (max-width: 760px) {
+  .masthead-earth { opacity: .32; }
+  .masthead-visual::after { background: linear-gradient(180deg, transparent 5%, var(--bg) 80%); }
+}
