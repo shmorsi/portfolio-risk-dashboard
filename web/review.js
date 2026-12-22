@@ -165,7 +165,7 @@ function renderMarkup(target, markup) {
 const empty = (title, description) => `<div class="empty-state"><strong>${esc(title)}</strong>${esc(description)}</div>`;
 const measure = (mix) => Boolean(mix && mix.risk_measurable !== false && finite(mix.max_drawdown));
 const warrant = (value) => value === true ? 'breached' : value === false ? 'within' : 'unverified';
-const colors = [['#f0a8d3','#3b263d'],['#9cdfc8','#243a36'],['#abbdf3','#28324b'],['#efc78c','#3b302c'],['#d8b1fc','#3a2d50'],['#96d9ed','#263949']];
+const colors = [['#8B2635','#F6E9EA'],['#173B2E','#E6EBE4'],['#3F6B8A','#E6EDF2'],['#7A5418','#F6EEDA'],['#4A3F6B','#ECE8F1'],['#2F5566','#E4ECEF']];
 const colorsFor = (ticker) => colors[Array.from(String(ticker)).reduce((a, v) => a + v.charCodeAt(0), 0) % colors.length];
 
 function init() {
