@@ -113,3 +113,12 @@ h1, h2, h3, .masthead h1 { font-family: "Newsreader", Georgia, "Times New Roman"
   .masthead-earth { opacity: .32; }
   .masthead-visual::after { background: linear-gradient(180deg, transparent 5%, var(--bg) 80%); }
 }
+
+/* Order preview panel: the heading inherited near-white text from the old dark theme. */
+.scenario { color: var(--review-ink); border-radius: 2px; }
+.scenario h3, .scenario #scenario-title { color: var(--review-ink); }
+.scenario .kicker { color: #8B2635; }
+.scenario p:not(.kicker) { color: #3D434C; }
+.scenario-button:focus-visible { outline-color: var(--review-ink); }
+/* Holding tickers: dark chips with pastel letters and pastel bars came from the dark theme. */
+.ticker-symbol { border-radius: 2px; border: 1px solid var(--line); }
